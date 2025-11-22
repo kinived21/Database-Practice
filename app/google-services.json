@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1030298464338",
+    "project_id": "databasepractice-5440a",
+    "storage_bucket": "databasepractice-5440a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1030298464338:android:a3dedcbd226740b9e02f8b",
+        "android_client_info": {
+          "package_name": "com.example.database"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSHdnUEtK7cs2tX5scRbvQTWvmCV4V7sA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
