@@ -1,9 +1,11 @@
 package com.example.database
 
+import android.content.Intent
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
+import android.widget.TextView
 import android.widget.Toast
 import com.google.android.material.textfield.TextInputEditText
 import com.google.firebase.database.DatabaseReference
@@ -38,9 +40,14 @@ class MainActivity : AppCompatActivity() {
                 userName.text?.clear()
                 etPassword.text?.clear()
                 Toast.makeText(this,"User Sign Up Successfully!!",Toast.LENGTH_SHORT).show()
-            }.addOnSuccessListener {
+            }.addOnFailureListener {
                 Toast.makeText(this,"User Failed to Sign Up!!",Toast.LENGTH_SHORT).show()
             }
+        }
+        val signInIntent = findViewById<TextView>(R.id.tvSignIntent)
+        signInIntent.setOnClickListener{
+            val openSignInActivity = Intent(this,SignInActivity::class.java)
+            startActivity(openSignInActivity)
         }
     }
 }

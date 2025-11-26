@@ -113,4 +113,13 @@
         android:layout_gravity="center"
         android:backgroundTint="@color/yellow"/>
 
+    <TextView
+        android:id="@+id/tvSignIntent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"
+        android:text="If you already Registered, click SIGN IN" />
+
 </LinearLayout>
